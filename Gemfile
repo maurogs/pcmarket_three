@@ -103,6 +103,6 @@ group :test do
   gem "webmock"
 end
 
-gem "commonmarker", "~> 2.10"
+gem "commonmarker", "~> 3.0"
 
 gem "rack-cors", "~> 3.0"
